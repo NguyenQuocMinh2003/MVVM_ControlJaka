@@ -1,0 +1,207 @@
+﻿<Window x:Class="UI_Jaka.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:UI_Jaka"
+        xmlns:viewModel="clr-namespace:UI_Jaka.MVVM.ViewModel"
+        mc:Ignorable="d"
+        Height="600" Width="920"
+        WindowStyle="None"
+        Background="Transparent"
+        AllowsTransparency="True">
+
+    <Window.DataContext>
+        <viewModel:MainViewModel/>
+    </Window.DataContext>
+
+    <Border Background="#272537"
+            CornerRadius="20">
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="{Binding MenuWidth}"/>
+                <ColumnDefinition/>
+            </Grid.ColumnDefinitions>
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="75"/>
+                <RowDefinition/>
+            </Grid.RowDefinitions>
+
+            <TextBlock Text="JAKA"
+                       VerticalAlignment="Bottom"
+                       HorizontalAlignment="Center"
+                       Foreground="#D32F2F"
+                       FontSize="22"
+                       FontWeight="Bold"
+                       Margin="0,0,0,23"
+                       FontFamily="/Font/#Poppins"
+                       
+                       />
+
+            <StackPanel Grid.Row="1">
+                <Button Content="☰"
+                Width="30"
+                Height="40"
+                Margin="0 0 16 0"
+                Command="{Binding ToggleMenuCommand}"
+                FontSize="25"
+                Foreground="White"
+                FontWeight="UltraBlack"
+                Background="Transparent"
+                BorderBrush="Transparent"
+                Style="{StaticResource ButtonTheme}"
+                Cursor="Hand"/>
+
+                <RadioButton
+                Height="50"
+                Style="{StaticResource MenuButtonTheme}"
+                Command="{Binding HomeViewCommand}">
+
+                    <!-- Nội dung -->
+                    <RadioButton.Content>
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="🏠" FontWeight="Black"
+                        FontSize="18"
+                        Margin="0,0,10,0"/>
+                            <TextBlock Text="Home" FontWeight="ExtraLight"
+                        FontSize="17"
+                        FontFamily="/Font/#Poppins"/>
+                        </StackPanel>
+                    </RadioButton.Content>
+
+                    <!-- TOOLTIP -->
+                    <RadioButton.ToolTip>
+                        <ToolTip Content="Home"
+                    Style="{StaticResource MenuToolTipStyle}">
+                            <ToolTip.Visibility>
+                                <Binding Path="IsMenuOpen"
+                            Converter="{StaticResource InverseBooleanToVisibilityConverter}"/>
+                            </ToolTip.Visibility>
+                        </ToolTip>
+                    </RadioButton.ToolTip>
+
+                </RadioButton>
+
+
+                <RadioButton
+                Height="50"
+                Style="{StaticResource MenuButtonTheme}"
+                Command="{Binding FunctionViewCommand}">
+
+                    <!-- Nội dung -->
+                    <RadioButton.Content>
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="🛠️" FontWeight="Black"
+                    FontSize="18"
+                    Margin="0,0,10,0"/>
+                            <TextBlock Text="Functions"
+                    FontSize="17" FontWeight="ExtraLight"
+                    FontFamily="/Font/#Poppins"/>
+                        </StackPanel>
+                    </RadioButton.Content>
+
+                    <!-- TOOLTIP -->
+                    <RadioButton.ToolTip>
+                        <ToolTip Content="Functions"
+                Style="{StaticResource MenuToolTipStyle}">
+                            <ToolTip.Visibility>
+                                <Binding Path="IsMenuOpen"
+                        Converter="{StaticResource InverseBooleanToVisibilityConverter}"/>
+                            </ToolTip.Visibility>
+                        </ToolTip>
+                    </RadioButton.ToolTip>
+
+                </RadioButton>
+
+                <RadioButton
+                Height="50"
+                Style="{StaticResource MenuButtonTheme}"
+                Command="{Binding SettingViewCommand}">
+
+                    <!-- Nội dung -->
+                    <RadioButton.Content>
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="🤖"
+                    FontSize="18"
+                    FontWeight="Black"
+                    Margin="0,0,10,0"/>
+                            <TextBlock Text="RobotMotion"
+                    FontSize="17"
+                    FontWeight="ExtraLight"                  
+                    FontFamily="/Font/#Poppins"/>
+                        </StackPanel>
+                    </RadioButton.Content>
+
+                    <!-- TOOLTIP -->
+                    <RadioButton.ToolTip>
+                        <ToolTip Content="Settings"
+                Style="{StaticResource MenuToolTipStyle}">
+                            <ToolTip.Visibility>
+                                <Binding Path="IsMenuOpen"
+                        Converter="{StaticResource InverseBooleanToVisibilityConverter}"/>
+                            </ToolTip.Visibility>
+                        </ToolTip>
+                    </RadioButton.ToolTip>
+
+                </RadioButton>
+                
+
+            </StackPanel>
+            
+            <Grid Grid.Column="1"
+                  Height="50"
+                  VerticalAlignment="Center"
+                  MouseLeftButtonDown="Header_MouseLeftButtonDown"
+                  Background="Transparent">
+
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <!-- Search -->
+                    <ColumnDefinition/>
+                    <!-- Spacer -->
+                    <ColumnDefinition Width="Auto"/>
+                    <!-- Close -->
+                </Grid.ColumnDefinitions>
+
+                <!-- Search box -->
+                <TextBox Grid.Column="0"
+             Width="250"
+             Height="40"
+             Margin="5"
+             Style="{StaticResource ModernTextbox}"/>
+
+                <!-- Button Close -->
+                <Button Grid.Column="2"
+            Content="❌"
+            Width="30"
+            Height="35"
+            FontSize="20"
+            Background="#272537"
+            Foreground="Wheat"
+            BorderBrush="Transparent"
+            Cursor="Hand"
+            Margin="0,0,0,0"
+            Command="{Binding PowerOffCommand}"/>
+                <Button Grid.Column="2"
+            Content="➖"
+            Width="30"
+            Height="35"
+            FontSize="20"
+            Background="#272537"
+            Foreground="Wheat"
+            BorderBrush="Transparent"
+            Cursor="Hand"
+            Margin="0,0,70,0"
+            Command="{Binding MinimizeCommand}"/>
+            </Grid>
+
+
+
+            <ContentControl Grid.Row="1"
+                            Grid.Column="1"
+                            Margin="10"
+                            Content="{Binding CurrenView}"/>
+        </Grid>
+    </Border>
+</Window>

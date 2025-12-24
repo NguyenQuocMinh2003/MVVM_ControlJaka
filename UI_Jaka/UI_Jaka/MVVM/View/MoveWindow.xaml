@@ -1,0 +1,121 @@
+﻿<Window x:Class="UI_Jaka.MVVM.View.MoveWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:UI_Jaka.MVVM.View"
+        xmlns:validation="clr-namespace:UI_Jaka.Validation"
+
+        mc:Ignorable="d"
+        Title="MoveWindow" Height="450" Width="800">
+    <ScrollViewer>
+        <StackPanel Margin="20">
+
+            <TextBlock Text="Joint Values" FontWeight="Bold" Margin="0,0,0,10"/>
+<!--
+            <TextBox Text="{Binding J1}" Margin="0,5"/>
+            <TextBox Text="{Binding J2}" Margin="0,5"/>
+            <TextBox Text="{Binding J3}" Margin="0,5"/>
+            <TextBox Text="{Binding J4}" Margin="0,5"/>
+            <TextBox Text="{Binding J5}" Margin="0,5"/>
+            <TextBox Text="{Binding J6}" Margin="0,5"/>
+-->
+            
+            <!--#endregion-->
+            <TextBox>
+                <TextBox.Text>
+                    <Binding Path="J1"
+                 Mode="TwoWay"
+                 UpdateSourceTrigger="PropertyChanged"
+                 StringFormat="F3">
+                        <Binding.ValidationRules>
+                            <validation:DoubleRangeRule Min="-180" Max="180"/>
+                        </Binding.ValidationRules>
+                    </Binding>
+                </TextBox.Text>
+            </TextBox>
+            <TextBox>
+                <TextBox.Text>
+                    <Binding Path="J2"
+                 Mode="TwoWay"
+                 UpdateSourceTrigger="PropertyChanged"
+                 StringFormat="F3">
+                        <Binding.ValidationRules>
+                            <validation:DoubleRangeRule Min="-180" Max="180"/>
+                        </Binding.ValidationRules>
+                    </Binding>
+                </TextBox.Text>
+            </TextBox>
+            <TextBox>
+                <TextBox.Text>
+                    <Binding Path="J3"
+     Mode="TwoWay"
+     UpdateSourceTrigger="PropertyChanged"
+     StringFormat="F3">
+                        <Binding.ValidationRules>
+                            <validation:DoubleRangeRule Min="-180" Max="180"/>
+                        </Binding.ValidationRules>
+                    </Binding>
+                </TextBox.Text>
+            </TextBox>
+            <TextBox>
+                <TextBox.Text>
+                    <Binding Path="J4"
+     Mode="TwoWay"
+     UpdateSourceTrigger="PropertyChanged"
+     StringFormat="F3">
+                        <Binding.ValidationRules>
+                            <validation:DoubleRangeRule Min="-180" Max="180"/>
+                        </Binding.ValidationRules>
+                    </Binding>
+                </TextBox.Text>
+            </TextBox>
+            <TextBox>
+                <TextBox.Text>
+                    <Binding Path="J5"
+     Mode="TwoWay"
+     UpdateSourceTrigger="PropertyChanged"
+     StringFormat="F3">
+                        <Binding.ValidationRules>
+                            <validation:DoubleRangeRule Min="-180" Max="180"/>
+                        </Binding.ValidationRules>
+                    </Binding>
+                </TextBox.Text>
+            </TextBox>
+            <TextBox>
+                <TextBox.Text>
+                    <Binding Path="J6"
+     Mode="TwoWay"
+     UpdateSourceTrigger="PropertyChanged"
+     StringFormat="F3">
+                        <Binding.ValidationRules>
+                            <validation:DoubleRangeRule Min="-180" Max="180"/>
+                        </Binding.ValidationRules>
+                    </Binding>
+                </TextBox.Text>
+            </TextBox>
+
+
+            <!--#endregion-->
+            
+            <TextBlock Text="Cartesian Values" FontWeight="Bold" Margin="20,20,0,10"/>
+
+            <TextBox Text="{Binding X}" Margin="0,5"/>
+            <TextBox Text="{Binding Y}" Margin="0,5"/>
+            <TextBox Text="{Binding Z}" Margin="0,5"/>
+            <TextBox Text="{Binding Rx}" Margin="0,5"/>
+            <TextBox Text="{Binding Ry}" Margin="0,5"/>
+            <TextBox Text="{Binding Rz}" Margin="0,5"/>
+
+            <StackPanel Orientation="Horizontal" Margin="0,20,0,0">
+                <Button Content="MoveJ" Width="120" Command="{Binding MoveJCommand}"/>
+                <Button Content="MoveL" Width="120" Margin="20,0,0,0" Command="{Binding MoveLCommand}" />
+                <Button Content="Calculate IK" Command="{Binding CalculateIKCommand}" Margin="5" IsEnabled="{Binding IsIKValid}"/>
+            </StackPanel>
+            <TextBlock Text="Speed (%)"/>
+            <TextBlock Text="{Binding Session.SpeedPercent}"/>
+
+
+        </StackPanel>
+    </ScrollViewer>
+</Window>

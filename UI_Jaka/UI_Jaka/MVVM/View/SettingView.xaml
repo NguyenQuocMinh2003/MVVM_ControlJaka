@@ -1,0 +1,592 @@
+﻿<UserControl x:Class="UI_Jaka.MVVM.View.SettingView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:core="clr-namespace:UI_Jaka.Core"
+             mc:Ignorable="d">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel Margin="20">
+
+            <!-- ================= JOINT POSITION ================= -->
+            <Border Style="{StaticResource CardStyle}">
+                <StackPanel>
+
+                    <!-- TITLE -->
+                    <TextBlock Text="Joint Jog" HorizontalAlignment="Center"
+                   FontSize="20"
+                   FontWeight="Bold"
+                   Foreground="White"
+                               
+                   Margin="0,0,0,10"/>
+
+                    <!-- TABLE -->
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="1.2*"/>
+                            <ColumnDefinition Width="1.5*"/>
+                            <ColumnDefinition Width="1.7*"/>
+                            <ColumnDefinition Width="1.5*"/>
+                        </Grid.ColumnDefinitions>
+
+                        <!-- HEADER -->
+                        <TextBlock Grid.Column="0"
+                        Text="Joint number"
+                        FontWeight="SemiBold"
+                        Foreground="LightGray"
+                        FontSize="12"
+                        Margin="0"/>
+                        
+                        <TextBlock Grid.Column="1"
+                       Text="Joint position"
+                       FontWeight="SemiBold"
+                       Foreground="LightGray"
+                       FontSize="12"
+                       Margin="0"/>
+                        
+                        <WrapPanel Grid.Column="2">
+                            <TextBlock 
+                                Text="JogStep (Deg)"
+                                FontWeight="SemiBold"
+                                FontSize="12"
+                                Foreground="LightGray"
+                                Margin="0"/>
+                            <TextBox Width="30"
+                                 Margin="10,0,0,0"
+                                 HorizontalContentAlignment="Center"
+                                 Text="{Binding Source={x:Static core:RobotSession.Instance},
+                                                Path=JogStepDeg,
+                                                Mode=TwoWay}"/>
+                        </WrapPanel>
+
+
+                        <WrapPanel Grid.Column="3">
+                            <TextBlock
+                            Text="JogPosition (Deg)"
+                            FontSize="12"
+                            FontWeight="SemiBold"
+                            Foreground="LightGray"
+                            Margin="0"/>
+                            <TextBox Width="30"
+                            Margin="10,0,0,0"
+                            HorizontalContentAlignment="Center"
+                            Text="{Binding Source={x:Static core:RobotSession.Instance},
+                                        Path=JogPosDeg,
+                                        Mode=TwoWay}"/>
+                        </WrapPanel>
+                        
+
+                        <!-- BODY -->
+                        <Grid Grid.Row="1" Grid.ColumnSpan="4" Margin="0,10,0,0">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="1.2*"/>
+                                <ColumnDefinition Width="1.5*"/>
+                                <ColumnDefinition Width="1.7*"/>
+                                <ColumnDefinition Width="1.5*"/>
+                            </Grid.ColumnDefinitions>
+
+                            <!-- CỘT 1 -->
+                            <StackPanel Grid.Column="0">
+                                <!-- JOINT -->
+                                <Grid Margin="0.4, 20, 0, 5">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="auto"/>
+                                    </Grid.ColumnDefinitions>
+
+                                    <TextBlock Text="Joint 1" Grid.Column="0"
+                                               VerticalAlignment="Center"                
+                                               Foreground="White"/>
+                                </Grid>
+                                
+                                <Grid Margin="0.4, 28, 0, 5">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="auto"/>
+                                    </Grid.ColumnDefinitions>
+
+                                    <TextBlock Text="Joint 2" Grid.Column="0"
+               VerticalAlignment="Center"                
+               Foreground="White"/>
+                                </Grid>
+                                
+                                <Grid Margin="0.4, 27, 0, 5">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="auto"/>
+                                    </Grid.ColumnDefinitions>
+
+                                    <TextBlock Text="Joint 3" Grid.Column="0"
+               VerticalAlignment="Center"                
+               Foreground="White"/>
+                                </Grid>
+                                
+                                <Grid Margin="0.4, 26, 0, 5">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="auto"/>
+                                    </Grid.ColumnDefinitions>
+                                    <TextBlock Text="Joint 4" Grid.Column="0"
+               VerticalAlignment="Center"                
+               Foreground="White"/>
+                                </Grid>
+                                
+                                <Grid Margin="0.4, 26, 0, 5">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="auto"/>
+                                    </Grid.ColumnDefinitions>
+                                    <TextBlock Text="Joint 5" Grid.Column="0"
+               VerticalAlignment="Center"                
+               Foreground="White"/>
+                                </Grid>
+                                
+                                <Grid Margin="0.4, 28, 0, 5">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="auto"/>
+                                    </Grid.ColumnDefinitions>
+                                    <TextBlock Text="Joint 6" Grid.Column="0"
+               VerticalAlignment="Center"                
+               Foreground="White"/>
+                                </Grid>
+
+                            </StackPanel>
+
+                            <!-- CỘT 2 -->
+                            <StackPanel Grid.Column="1">
+                                <!-- Joint position-->
+                                <Grid Margin="0, 19, 0, 0">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="107"/>
+                                    </Grid.ColumnDefinitions>
+
+                                    <Button Content="{Binding J1Disp}" Command="{Binding OpenMovePopupCommand}" CommandParameter="joint"/>
+                                </Grid>
+
+                                <Grid Margin="0, 27, 0, 0">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="107"/>
+                                    </Grid.ColumnDefinitions>
+
+                                    <Button Content="{Binding J2Disp}" Command="{Binding OpenMovePopupCommand}" CommandParameter="joint"/>
+                                </Grid>
+                                <Grid Margin="0, 27, 0, 0">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="107"/>
+                                    </Grid.ColumnDefinitions>
+
+                                    <Button Content="{Binding J3Disp}" Command="{Binding OpenMovePopupCommand}" CommandParameter="joint"/>
+                                </Grid>
+                                <Grid Margin="0, 28, 0, 0">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="107"/>
+                                    </Grid.ColumnDefinitions>
+
+                                    <Button Content="{Binding J4Disp}" Command="{Binding OpenMovePopupCommand}" CommandParameter="joint"/>
+                                </Grid>
+                                <Grid Margin="0, 28, 0, 0">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="107"/>
+                                    </Grid.ColumnDefinitions>
+
+                                    <Button  Content="{Binding J5Disp}" Command="{Binding OpenMovePopupCommand}" CommandParameter="joint"/>
+                                </Grid>
+                                <Grid Margin="0, 30, 0, 0">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="107"/>
+                                    </Grid.ColumnDefinitions>
+
+                                    <Button Content="{Binding J6Disp}" Command="{Binding OpenMovePopupCommand}" CommandParameter="joint"/>
+                                </Grid>
+                            </StackPanel>
+
+                            <!-- CỘT 3 -->
+                            <StackPanel Grid.Column="2" >
+                                <!-- jog step -->
+                                <!-- BUTTONS -->
+                                <Grid Margin="0, 10, 0, 5">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="auto"/>
+                                    </Grid.ColumnDefinitions>
+                                    <StackPanel Orientation="Horizontal">
+                                        <Button Style="{StaticResource RobotButton}"
+                Content="◀"
+                Command="{Binding JogMinusCommand}"
+                CommandParameter="0"/>
+
+                                        <Button Style="{StaticResource RobotButton}"
+                Content="▶"
+                Command="{Binding JogPlusCommand}"
+                CommandParameter="0"/>
+                                    </StackPanel>
+                                </Grid>
+                                
+                                <Grid Margin="0, 4, 0, 5">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="auto"/>
+                                    </Grid.ColumnDefinitions>
+                                    <StackPanel Orientation="Horizontal">
+                                        <Button Style="{StaticResource RobotButton}"
+Content="◀"
+Command="{Binding JogMinusCommand}"
+CommandParameter="1"/>
+
+                                        <Button Style="{StaticResource RobotButton}"
+Content="▶"
+Command="{Binding JogPlusCommand}"
+CommandParameter="1"/>
+                                    </StackPanel>
+                                </Grid>
+
+                                <Grid Margin="0, 5, 0, 5">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="auto"/>
+                                    </Grid.ColumnDefinitions>
+                                    <StackPanel Orientation="Horizontal">
+                                        <Button Style="{StaticResource RobotButton}"
+Content="◀"
+Command="{Binding JogMinusCommand}"
+CommandParameter="2"/>
+
+                                        <Button Style="{StaticResource RobotButton}"
+Content="▶"
+Command="{Binding JogPlusCommand}"
+CommandParameter="2"/>
+                                    </StackPanel>
+                                </Grid>
+
+                                <Grid Margin="0, 5, 0, 5">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="auto"/>
+                                    </Grid.ColumnDefinitions>
+                                    <StackPanel Orientation="Horizontal">
+                                        <Button Style="{StaticResource RobotButton}"
+Content="◀"
+Command="{Binding JogMinusCommand}"
+CommandParameter="3"/>
+
+                                        <Button Style="{StaticResource RobotButton}"
+Content="▶"
+Command="{Binding JogPlusCommand}"
+CommandParameter="3"/>
+                                    </StackPanel>
+                                </Grid>
+
+                                <Grid Margin="0, 5, 0, 5">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="auto"/>
+                                    </Grid.ColumnDefinitions>
+                                    <StackPanel Orientation="Horizontal">
+                                        <Button Style="{StaticResource RobotButton}"
+Content="◀"
+Command="{Binding JogMinusCommand}"
+CommandParameter="4"/>
+
+                                        <Button Style="{StaticResource RobotButton}"
+Content="▶"
+Command="{Binding JogPlusCommand}"
+CommandParameter="4"/>
+                                    </StackPanel>
+                                </Grid>
+
+                                <Grid Margin="0, 5, 0, 5">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="auto"/>
+                                    </Grid.ColumnDefinitions>
+                                    <StackPanel Orientation="Horizontal">
+                                        <Button Style="{StaticResource RobotButton}"
+Content="◀"
+Command="{Binding JogMinusCommand}"
+CommandParameter="5"/>
+
+                                        <Button Style="{StaticResource RobotButton}"
+Content="▶"
+Command="{Binding JogPlusCommand}"
+CommandParameter="5"/>
+                                    </StackPanel>
+                                </Grid>
+                                <TextBlock Text="{Binding Session.JogStepDeg, StringFormat='Step: {0:F1} deg'}"
+Foreground="LightGray" Margin="7,0,0,0"/>
+                            </StackPanel>
+                            <!-- CỘT 4 -->
+                            <StackPanel Grid.Column="3">
+                                <!-- JOINT 1 -->
+                                <Grid Margin="10, 10, 30, 0">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="auto"/>
+                                    </Grid.ColumnDefinitions>
+                                    <StackPanel Orientation="Horizontal">
+                                        <Button Style="{StaticResource RobotButton}"
+                                                Content="-J1"
+                                                Command="{Binding JogJointPosCommand}"
+                                                CommandParameter="J1-"/>
+
+                                        <Button Style="{StaticResource RobotButton}"
+                                                Content="+J1"
+                                                Command="{Binding JogJointPosCommand}"
+                                                CommandParameter="J1+"/>
+                                    </StackPanel>
+                                </Grid>
+
+                                <Grid Margin="10, 10, 30, 0">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="auto"/>
+                                    </Grid.ColumnDefinitions>
+                                    <StackPanel Orientation="Horizontal">
+                                        <Button Style="{StaticResource RobotButton}"
+                Content="-J2"
+                Command="{Binding JogJointPosCommand}"
+                CommandParameter="J2-"/>
+
+                                        <Button Style="{StaticResource RobotButton}"
+                Content="+J2"
+                Command="{Binding JogJointPosCommand}"
+                CommandParameter="J2+"/>
+                                    </StackPanel>
+                                </Grid>
+
+                                <Grid Margin="10, 10, 30, 0">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="auto"/>
+                                    </Grid.ColumnDefinitions>
+                                    <StackPanel Orientation="Horizontal">
+                                        <Button Style="{StaticResource RobotButton}"
+                Content="-J3"
+                Command="{Binding JogJointPosCommand}"
+                CommandParameter="J3-"/>
+
+                                        <Button Style="{StaticResource RobotButton}"
+                Content="+J3"
+                Command="{Binding JogJointPosCommand}"
+                CommandParameter="J3+"/>
+                                    </StackPanel>
+                                </Grid>
+
+                                <Grid Margin="10, 10, 30, 0">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="auto"/>
+                                    </Grid.ColumnDefinitions>
+                                    <StackPanel Orientation="Horizontal">
+                                        <Button Style="{StaticResource RobotButton}"
+                Content="-J4"
+                Command="{Binding JogJointPosCommand}"
+                CommandParameter="J4-"/>
+
+                                        <Button Style="{StaticResource RobotButton}"
+                Content="+J4"
+                Command="{Binding JogJointPosCommand}"
+                CommandParameter="J4+"/>
+                                    </StackPanel>
+                                </Grid>
+
+                                <Grid Margin="10, 10, 30, 0">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="auto"/>
+                                    </Grid.ColumnDefinitions>
+                                    <StackPanel Orientation="Horizontal">
+                                        <Button Style="{StaticResource RobotButton}"
+                Content="-J5"
+                Command="{Binding JogJointPosCommand}"
+                CommandParameter="J5-"/>
+
+                                        <Button Style="{StaticResource RobotButton}"
+                Content="+J5"
+                Command="{Binding JogJointPosCommand}"
+                CommandParameter="J5+"/>
+                                    </StackPanel>
+                                </Grid>
+
+                                <Grid Margin="10, 10, 30, 0">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="auto"/>
+                                    </Grid.ColumnDefinitions>
+                                    <StackPanel Orientation="Horizontal">
+                                        <Button Style="{StaticResource RobotButton}"
+                Content="-J6"
+                Command="{Binding JogJointPosCommand}"
+                CommandParameter="J6-"/>
+
+                                        <Button Style="{StaticResource RobotButton}"
+                Content="+J6"
+                Command="{Binding JogJointPosCommand}"
+                CommandParameter="J6+"/>
+                                    </StackPanel>
+                                </Grid>
+                                <TextBlock Text="{Binding Session.JogPosDeg, StringFormat='Postion: {0:F1} deg'}"
+Foreground="LightGray" Margin="15,4,0,0"/>
+                            </StackPanel>
+                        </Grid>
+                        
+
+                    </Grid>
+                    
+                </StackPanel>
+            </Border>
+
+
+            <!-- ================= CARTESIAN ================= -->
+            <Grid Margin="0,0,0,0">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+
+                <!-- Translation -->
+                <StackPanel Grid.Column="0">
+                    <TextBlock Text="Translation (mm)" Foreground="Gray" Margin="0,0,0,6"/>
+
+                    <!-- X -->
+                    <Grid Margin="0,2">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="*"/>
+                          
+                        </Grid.ColumnDefinitions>
+
+                        
+                        <Button Grid.Column="0"
+                    Style="{StaticResource RobotButton}"
+                    Content="{Binding XDisp}"
+                    Command="{Binding OpenMovePopupCommand}"
+                    CommandParameter="X"/>
+
+                        <Button Grid.Column="1"
+                    Style="{StaticResource RobotButton}"
+                    Content="{Binding YDisp}"
+                    Command="{Binding OpenMovePopupCommand}"
+                    CommandParameter="X"/>
+
+                        <Button Grid.Column="2"
+                    Style="{StaticResource RobotButton}"
+                    Content="{Binding ZDisp}"
+                    Command="{Binding OpenMovePopupCommand}"
+                    CommandParameter="X"/>
+                    </Grid>
+
+                </StackPanel>
+
+                <!-- Rotation -->
+                <StackPanel Grid.Column="1" Margin="12,0,0,0">
+                    <TextBlock Text="Rotation (°)" Foreground="Gray" Margin="0,0,0,6"/>
+
+                    <!-- RX -->
+                    <Grid Margin="0,2">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+
+                        
+                        <Button Grid.Column="0"
+                    Style="{StaticResource RobotButton}"
+                    Content="{Binding RxDisp}"
+                    Command="{Binding OpenMovePopupCommand}"
+                    CommandParameter="RX"/>
+
+                        <Button Grid.Column="1"
+                    Style="{StaticResource RobotButton}"
+                    Content="{Binding RyDisp}"
+                    Command="{Binding OpenMovePopupCommand}"
+                    CommandParameter="RY"/>
+
+                        <Button Grid.Column="2"
+                    Style="{StaticResource RobotButton}"
+                    Content="{Binding RzDisp}"
+                    Command="{Binding OpenMovePopupCommand}"
+                    CommandParameter="RZ"/>
+
+
+                    </Grid>
+                </StackPanel>
+            </Grid>
+
+
+            <!-- ================= SPEED ================= -->
+            <Border Style="{StaticResource CardStyle}">
+                <StackPanel>
+                    <TextBlock Text="Moving Speed"
+               Foreground="White"
+               FontWeight="Bold"/>
+
+                    <Slider Minimum="1"
+            Maximum="100"
+            Value="{Binding Session.SpeedPercent}"
+            Margin="0,10"/>
+
+                    <TextBlock Text="{Binding Session.SpeedPercent, StringFormat='{}{0:F0}%'}"
+               HorizontalAlignment="Center"
+               Foreground="LightGray"/>
+                </StackPanel>
+
+            </Border>
+            <!-- ================= TEACH POINT TABLE ================= -->
+            <Border Style="{StaticResource CardStyle}">
+                <StackPanel>
+                    <TextBlock Text="Teach Points" FontSize="20" FontWeight="Bold" Foreground="White"/>
+                    <WrapPanel HorizontalAlignment="Center">
+                        <Button Content="Save Teach" Style="{StaticResource RobotButton}"
+        Command="{Binding SaveTeachCommand}" />
+
+                        <Button Content="Load Near" Style="{StaticResource RobotButton}"
+        Command="{Binding LoadTeachCommand}" />
+
+                        <Button Content="Export JKSCRIPT" Style="{StaticResource RobotButton}"
+        Command="{Binding ExportJkscriptCommand}" />
+                        <Button Content="Run Load" Style="{StaticResource RobotButton}"
+Command="{Binding RunTeachCommand}" />
+                        <Button Content="Teach" Style="{StaticResource RobotButton}"
+        Command="{Binding TeachPointCommand}" />
+                    </WrapPanel>
+                    <DataGrid ItemsSource="{Binding TeachPoints}"
+          SelectedItem="{Binding SelectedTeachPoint}"
+          AutoGenerateColumns="False"
+          Height="220"
+          Margin="0,10,0,0">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="Name" Binding="{Binding Name}" Width="60"/>
+                        <DataGridTextColumn Header="X" Binding="{Binding X}" Width="60"/>
+                        <DataGridTextColumn Header="Y" Binding="{Binding Y}" Width="60"/>
+                        <DataGridTextColumn Header="Z" Binding="{Binding Z}" Width="60"/>
+                        <DataGridTextColumn Header="Speed" Binding="{Binding Speed}" Width="60"/>
+                        <DataGridTextColumn Header="Wait(ms)" Binding="{Binding Wait}" Width="80"/>
+                        <DataGridTextColumn Header="Others" Width="*"/>
+                    </DataGrid.Columns>
+                    </DataGrid>
+                    <WrapPanel HorizontalAlignment="Center">
+                        <TextBlock Text="Program Name" Foreground="White" Margin="5"/>
+                        <TextBox Text="{Binding ProgramName}"
+Width="150"
+Margin="5"/>
+                    </WrapPanel>
+                    
+                </StackPanel>
+            </Border>
+            <!-- ================= List Program Teach ================= -->
+            <Border Style="{StaticResource CardStyle}">
+                <StackPanel>
+                    <TextBlock Text="Programs List" FontSize="20" FontWeight="Bold" Foreground="White"/>
+                    <GroupBox Header="Teach Programs" Foreground="WhiteSmoke" Margin="5">
+                        <DockPanel>
+
+                            <StackPanel DockPanel.Dock="Bottom" Orientation="Horizontal"
+                    HorizontalAlignment="Center" Margin="0,5">
+                                <Button Content="Load"
+                    Command="{Binding LoadSelectedProgramCommand}"
+                    Width="70" Margin="3"/>
+                                <Button Content="Delete"
+                    Command="{Binding DeleteProgramCommand}"
+                    Width="70" Margin="3"/>
+                                <Button Content="Refresh"
+                    Command="{Binding RefreshProgramsCommand}"
+                    Width="70" Margin="3"/>
+                            </StackPanel>
+
+                            <ListBox ItemsSource="{Binding ProgramList}"
+                 SelectedItem="{Binding SelectedProgram}"
+                 Height="150"/>
+                        </DockPanel>
+                    </GroupBox>
+                </StackPanel>
+            </Border>
+
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

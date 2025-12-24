@@ -1,0 +1,134 @@
+﻿<UserControl x:Class="UI_Jaka.MVVM.View.FunctionView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:UI_Jaka.MVVM.View"
+             mc:Ignorable="d" 
+             d:DesignHeight="450" d:DesignWidth="800"
+             Background="Black">
+    <Grid Margin="20">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <!-- Menu -->
+            <ColumnDefinition Width="300"/>
+            <!-- Main content -->
+        </Grid.ColumnDefinitions>
+
+        <!-- ========== Sidebar ========== -->
+        <Border Grid.Column="1" CornerRadius="12" Background="#FFFAFAFA" BorderBrush="#E0E0E0" BorderThickness="1" Padding="10">
+            
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+                <TextBlock Text="JAKA CONTROL" FontSize="20" FontWeight="Bold" Foreground="#D32F2F" Margin="10 10 0 20"/>
+
+                <!-- Các control khác -->
+
+                <TextBox Grid.Row="1"
+             Text="{Binding LogText, Mode=OneWay}"
+             IsReadOnly="True"
+             AcceptsReturn="True"
+             VerticalScrollBarVisibility="Auto"
+             HorizontalScrollBarVisibility="Disabled"
+             TextWrapping="Wrap"
+             FontFamily="Consolas"
+             Padding="5"/>
+            </Grid>
+
+        </Border>
+
+        <!-- ========== Main Content ========== -->
+        <ScrollViewer Grid.Column="0" Margin="00,0,20,0" VerticalScrollBarVisibility="Hidden">
+            <StackPanel Orientation="Vertical">
+
+                <!-- ====== 1. Basic Operations ====== -->
+                <Border Background="#FFFFFF" CornerRadius="12" Padding="20" BorderBrush="#E0E0E0" BorderThickness="1" >
+                    <StackPanel>
+                        <Border>
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+
+                                <TextBlock Text="Robot IP:"  FontSize="18" FontWeight="SemiBold" Foreground="#D32F2F"
+                   VerticalAlignment="Center"/>
+
+                                <TextBox Grid.Column="1"
+                 Height="36"
+                 Margin="10 0 0 0"
+                 Text="{Binding IpAddress, UpdateSourceTrigger=PropertyChanged}"/>
+                            </Grid>
+                        </Border>
+
+
+                        <UniformGrid Columns="3" Rows="2" Margin="0 10 0 0">
+                            <Button Content="Create Handler" Margin="5" Height="40" Background="#FFEEEEEE" Command="{Binding ConnectCommand}"/>
+                            <Button Content="Set TCP" Command="{Binding OpenTcpSettingCommand}" Margin="5" Height="40" Background="#FFEEEEEE"/>
+                            <Button Content="Emergency Stop" Margin="5" Height="40" Background="#FFCDD2" Foreground="Black" Command="{Binding EmergencyStopCommand}"/>
+
+                            <Button Margin="5" Height="40" Command="{Binding PowerToggleCommand}" Background="{Binding PowerOn, Converter={StaticResource PowerButtonConverter}, ConverterParameter=Background}">
+                                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                                    <TextBlock  Margin="0,0,8,0" Text="{Binding PowerOn, Converter={StaticResource PowerButtonConverter}, ConverterParameter=Icon}"/>
+                                    <TextBlock  Text="{Binding PowerOn, Converter={StaticResource PowerButtonConverter}, ConverterParameter=Text}"/>
+                                </StackPanel>
+                            </Button>
+
+                            <Button Margin="5" Height="40" Command="{Binding EnableToggleCommand}" Background="{Binding Enabled, Converter={StaticResource EnableButtonConverter}, ConverterParameter=Background}">
+                                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                                    <TextBlock  Margin="0,0,8,0" Text="{Binding Enabled, Converter={StaticResource EnableButtonConverter}, ConverterParameter=Icon}"/>
+                                    <TextBlock  Text="{Binding Enabled, Converter={StaticResource EnableButtonConverter}, ConverterParameter=Text}"/>
+                                </StackPanel>
+                            </Button>
+                            <Button Content="Shut Down" Margin="5" Height="40" Background="#FFEEEEEE" Command="{Binding DisconnectCommand}"/>
+                        </UniformGrid>
+                    </StackPanel>
+                </Border>
+                <!--6 testtttttt-->
+                <Border Background="#FFFFFF" CornerRadius="12" Padding="20" BorderBrush="#E0E0E0" BorderThickness="1">
+                    <StackPanel>
+                        <TextBlock Text="{Binding RobotState.PowerOn}" />
+
+
+                        <TextBlock Text="{Binding RobotState.Enabled}" />
+                        <TextBlock Text="{Binding RobotState.Error}" />
+                        <ItemsControl ItemsSource="{Binding RobotState.Joints}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <TextBlock Text="{Binding}" />
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                        <ItemsControl ItemsSource="{Binding RobotState.TcpPose}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <TextBlock Text="{Binding}" />
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                        <TextBlock Text="Payload Mass (kg):"/>
+                        <TextBlock Text="{Binding RobotState.Payload.Mass}" />
+
+                        <TextBlock Text="Centroid X (m):"/>
+                        <TextBlock Text="{Binding RobotState.Payload.Cx}" />
+
+                        <TextBlock Text="Centroid Y (m):"/>
+                        <TextBlock Text="{Binding RobotState.Payload.Cy}" />
+
+                        <TextBlock Text="Centroid Z (m):"/>
+                        <TextBlock Text="{Binding RobotState.Payload.Cz}" />
+                        <Button Content="Set Payload"
+        Width="120" Height="35"
+        Command="{Binding SetPayloadCommand}"/>
+
+                    </StackPanel>
+                </Border>
+                <!--7 testt set-->
+            </StackPanel>
+        </ScrollViewer>
+
+    </Grid>
+</UserControl>

@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Asus\\Desktop\\test\\4_11_25\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Desktop\\test\\4_11_25\\UI_Jaka\\UI_Jaka\\MVVM\\ViewModel\\FunctionViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:UI_Jaka\\UI_Jaka\\MVVM\\ViewModel\\FunctionViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Desktop\\test\\4_11_25\\UI_Jaka\\UI_Jaka\\Core\\ObservableObject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:UI_Jaka\\UI_Jaka\\Core\\ObservableObject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FunctionViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\4_11_25\\UI_Jaka\\UI_Jaka\\MVVM\\ViewModel\\FunctionViewModel.cs",
+              "RelativeDocumentMoniker": "UI_Jaka\\UI_Jaka\\MVVM\\ViewModel\\FunctionViewModel.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\4_11_25\\UI_Jaka\\UI_Jaka\\MVVM\\ViewModel\\FunctionViewModel.cs",
+              "RelativeToolTip": "UI_Jaka\\UI_Jaka\\MVVM\\ViewModel\\FunctionViewModel.cs",
+              "ViewState": "AgIAAIkBAAAAAAAAAAAAAJ0BAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T19:44:53.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ObservableObject.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\4_11_25\\UI_Jaka\\UI_Jaka\\Core\\ObservableObject.cs",
+              "RelativeDocumentMoniker": "UI_Jaka\\UI_Jaka\\Core\\ObservableObject.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\4_11_25\\UI_Jaka\\UI_Jaka\\Core\\ObservableObject.cs",
+              "RelativeToolTip": "UI_Jaka\\UI_Jaka\\Core\\ObservableObject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T06:19:20.431Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

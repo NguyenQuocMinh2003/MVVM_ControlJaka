@@ -1,0 +1,720 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\mvvm\\view\\functionview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\mvvm\\view\\functionview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\mvvm\\viewmodel\\functionviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\mvvm\\viewmodel\\functionviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\mvvm\\viewmodel\\tcpsettingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\mvvm\\viewmodel\\tcpsettingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\mvvm\\view\\settingview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\mvvm\\view\\settingview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\mvvm\\view\\tcpsettingwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\mvvm\\view\\tcpsettingwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\sdk\\jakaapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\sdk\\jakaapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\sdk\\jktype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\sdk\\jktype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\core\\robotsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\core\\robotsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\mvvm\\view\\setpayloadwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\mvvm\\view\\setpayloadwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\core\\helpers\\unitconverthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\core\\helpers\\unitconverthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\mvvm\\model\\robotstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\mvvm\\model\\robotstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\mvvm\\viewmodel\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\mvvm\\viewmodel\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\theme\\buttontheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\theme\\buttontheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\theme\\theme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\theme\\theme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\theme\\menubuttontheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\theme\\menubuttontheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\mvvm\\viewmodel\\jogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\mvvm\\viewmodel\\jogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\mvvm\\view\\movewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\mvvm\\view\\movewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\theme\\textboxtheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\theme\\textboxtheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\theme\\menutooltiptheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\theme\\menutooltiptheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\converters\\inversebooleantovisibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\converters\\inversebooleantovisibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\teach\\teachfileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\teach\\teachfileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\mvvm\\viewmodel\\settingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\mvvm\\viewmodel\\settingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\teach\\teachpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\teach\\teachpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\teach\\jakascriptbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\teach\\jakascriptbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\ui_jaka.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\ui_jaka.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\validation\\doublerangerule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\validation\\doublerangerule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\core\\robotjogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\core\\robotjogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\converters\\powerbuttonconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\converters\\powerbuttonconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\core\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\core\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\core\\observableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\core\\observableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\core\\enums\\jogdirection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\core\\enums\\jogdirection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\mvvm\\viewmodel\\setpayloadviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\mvvm\\viewmodel\\setpayloadviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\converters\\booltopowertextconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\converters\\booltopowertextconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\mvvm\\view\\homeview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\mvvm\\view\\homeview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\mvvm\\viewmodel\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\mvvm\\viewmodel\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\converters\\enablebuttonconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\converters\\enablebuttonconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\converters\\booltoenabletextconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\converters\\booltoenabletextconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\converters\\booltoflashcolorconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\converters\\booltoflashcolorconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\mvvm\\view\\homeview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\mvvm\\view\\homeview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|c:\\users\\asus\\desktop\\test\\app4\\mvvm_jaka-main-1\\mvvm_jaka-main\\ui_jaka\\ui_jaka\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36C51C2B-A401-4EE4-8951-5C5AA0B187BC}|UI_Jaka\\UI_Jaka.csproj|solutionrelative:ui_jaka\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TcpSettingViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\MVVM\\ViewModel\\TcpSettingViewModel.cs",
+              "RelativeDocumentMoniker": "UI_Jaka\\MVVM\\ViewModel\\TcpSettingViewModel.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\MVVM\\ViewModel\\TcpSettingViewModel.cs",
+              "RelativeToolTip": "UI_Jaka\\MVVM\\ViewModel\\TcpSettingViewModel.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAswIsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T08:22:31.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "jakaAPI.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\SDK\\jakaAPI.cs",
+              "RelativeDocumentMoniker": "UI_Jaka\\SDK\\jakaAPI.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\SDK\\jakaAPI.cs",
+              "RelativeToolTip": "UI_Jaka\\SDK\\jakaAPI.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAvwH0AAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T18:39:52.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FunctionView.xaml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\MVVM\\View\\FunctionView.xaml",
+              "RelativeDocumentMoniker": "UI_Jaka\\MVVM\\View\\FunctionView.xaml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\MVVM\\View\\FunctionView.xaml",
+              "RelativeToolTip": "UI_Jaka\\MVVM\\View\\FunctionView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-06T08:38:28.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FunctionViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\MVVM\\ViewModel\\FunctionViewModel.cs",
+              "RelativeDocumentMoniker": "UI_Jaka\\MVVM\\ViewModel\\FunctionViewModel.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\MVVM\\ViewModel\\FunctionViewModel.cs",
+              "RelativeToolTip": "UI_Jaka\\MVVM\\ViewModel\\FunctionViewModel.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAvwCAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T06:11:33.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SettingView.xaml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\MVVM\\View\\SettingView.xaml",
+              "RelativeDocumentMoniker": "UI_Jaka\\MVVM\\View\\SettingView.xaml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\MVVM\\View\\SettingView.xaml",
+              "RelativeToolTip": "UI_Jaka\\MVVM\\View\\SettingView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-24T09:25:34.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "jkType.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\SDK\\jkType.cs",
+              "RelativeDocumentMoniker": "UI_Jaka\\SDK\\jkType.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\SDK\\jkType.cs",
+              "RelativeToolTip": "UI_Jaka\\SDK\\jkType.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAjwGQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T11:28:06.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TcpSettingWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\MVVM\\View\\TcpSettingWindow.xaml",
+              "RelativeDocumentMoniker": "UI_Jaka\\MVVM\\View\\TcpSettingWindow.xaml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\MVVM\\View\\TcpSettingWindow.xaml",
+              "RelativeToolTip": "UI_Jaka\\MVVM\\View\\TcpSettingWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-24T08:21:24.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RobotSession.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Core\\RobotSession.cs",
+              "RelativeDocumentMoniker": "UI_Jaka\\Core\\RobotSession.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Core\\RobotSession.cs",
+              "RelativeToolTip": "UI_Jaka\\Core\\RobotSession.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAA2wHIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T09:34:47.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SetPayloadWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\MVVM\\View\\SetPayloadWindow.xaml",
+              "RelativeDocumentMoniker": "UI_Jaka\\MVVM\\View\\SetPayloadWindow.xaml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\MVVM\\View\\SetPayloadWindow.xaml",
+              "RelativeToolTip": "UI_Jaka\\MVVM\\View\\SetPayloadWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-08T12:23:11.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UnitConvertHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Core\\Helpers\\UnitConvertHelper.cs",
+              "RelativeDocumentMoniker": "UI_Jaka\\Core\\Helpers\\UnitConvertHelper.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Core\\Helpers\\UnitConvertHelper.cs",
+              "RelativeToolTip": "UI_Jaka\\Core\\Helpers\\UnitConvertHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T15:38:06.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RobotState.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\MVVM\\Model\\RobotState.cs",
+              "RelativeDocumentMoniker": "UI_Jaka\\MVVM\\Model\\RobotState.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\MVVM\\Model\\RobotState.cs",
+              "RelativeToolTip": "UI_Jaka\\MVVM\\Model\\RobotState.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwBYAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T09:23:21.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ButtonTheme.xaml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Theme\\ButtonTheme.xaml",
+              "RelativeDocumentMoniker": "UI_Jaka\\Theme\\ButtonTheme.xaml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Theme\\ButtonTheme.xaml",
+              "RelativeToolTip": "UI_Jaka\\Theme\\ButtonTheme.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-22T10:30:06.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "UI_Jaka\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\MainWindow.xaml",
+              "RelativeToolTip": "UI_Jaka\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-22T09:16:55.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\MVVM\\ViewModel\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "UI_Jaka\\MVVM\\ViewModel\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\MVVM\\ViewModel\\MainViewModel.cs",
+              "RelativeToolTip": "UI_Jaka\\MVVM\\ViewModel\\MainViewModel.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAA4wDgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T17:42:10.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MoveWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\MVVM\\View\\MoveWindow.xaml",
+              "RelativeDocumentMoniker": "UI_Jaka\\MVVM\\View\\MoveWindow.xaml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\MVVM\\View\\MoveWindow.xaml",
+              "RelativeToolTip": "UI_Jaka\\MVVM\\View\\MoveWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-11T17:41:15.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\App.xaml",
+              "RelativeDocumentMoniker": "UI_Jaka\\App.xaml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\App.xaml",
+              "RelativeToolTip": "UI_Jaka\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-04T07:04:27.315Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Theme.xaml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Theme\\Theme.xaml",
+              "RelativeDocumentMoniker": "UI_Jaka\\Theme\\Theme.xaml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Theme\\Theme.xaml",
+              "RelativeToolTip": "UI_Jaka\\Theme\\Theme.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-23T09:11:02.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "JogViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\MVVM\\ViewModel\\JogViewModel.cs",
+              "RelativeDocumentMoniker": "UI_Jaka\\MVVM\\ViewModel\\JogViewModel.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\MVVM\\ViewModel\\JogViewModel.cs",
+              "RelativeToolTip": "UI_Jaka\\MVVM\\ViewModel\\JogViewModel.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:09:34.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "UI_Jaka\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\MainWindow.xaml.cs",
+              "RelativeToolTip": "UI_Jaka\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAmwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T15:48:43.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MenuButtonTheme.xaml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Theme\\MenuButtonTheme.xaml",
+              "RelativeDocumentMoniker": "UI_Jaka\\Theme\\MenuButtonTheme.xaml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Theme\\MenuButtonTheme.xaml",
+              "RelativeToolTip": "UI_Jaka\\Theme\\MenuButtonTheme.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-06T08:02:21.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MenuToolTipTheme.xaml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Theme\\MenuToolTipTheme.xaml",
+              "RelativeDocumentMoniker": "UI_Jaka\\Theme\\MenuToolTipTheme.xaml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Theme\\MenuToolTipTheme.xaml",
+              "RelativeToolTip": "UI_Jaka\\Theme\\MenuToolTipTheme.xaml",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAwwA0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-22T09:28:36.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "TextBoxTheme.xaml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Theme\\TextBoxTheme.xaml",
+              "RelativeDocumentMoniker": "UI_Jaka\\Theme\\TextBoxTheme.xaml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Theme\\TextBoxTheme.xaml",
+              "RelativeToolTip": "UI_Jaka\\Theme\\TextBoxTheme.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-06T08:52:41.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "InverseBooleanToVisibilityConverter.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Converters\\InverseBooleanToVisibilityConverter.cs",
+              "RelativeDocumentMoniker": "UI_Jaka\\Converters\\InverseBooleanToVisibilityConverter.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Converters\\InverseBooleanToVisibilityConverter.cs",
+              "RelativeToolTip": "UI_Jaka\\Converters\\InverseBooleanToVisibilityConverter.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAkwA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T08:20:56.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DoubleRangeRule.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Validation\\DoubleRangeRule.cs",
+              "RelativeDocumentMoniker": "UI_Jaka\\Validation\\DoubleRangeRule.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Validation\\DoubleRangeRule.cs",
+              "RelativeToolTip": "UI_Jaka\\Validation\\DoubleRangeRule.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAcwBAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T04:08:17.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "TeachPoint.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Teach\\TeachPoint.cs",
+              "RelativeDocumentMoniker": "UI_Jaka\\Teach\\TeachPoint.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Teach\\TeachPoint.cs",
+              "RelativeToolTip": "UI_Jaka\\Teach\\TeachPoint.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAkwBwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T18:20:06.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "SettingViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\MVVM\\ViewModel\\SettingViewModel.cs",
+              "RelativeDocumentMoniker": "UI_Jaka\\MVVM\\ViewModel\\SettingViewModel.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\MVVM\\ViewModel\\SettingViewModel.cs",
+              "RelativeToolTip": "UI_Jaka\\MVVM\\ViewModel\\SettingViewModel.cs",
+              "ViewState": "AgIAAFQBAAAAAAAAAAAgwGABAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:43:01.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "UI_Jaka.csproj",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\UI_Jaka.csproj",
+              "RelativeDocumentMoniker": "UI_Jaka\\UI_Jaka.csproj",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\UI_Jaka.csproj",
+              "RelativeToolTip": "UI_Jaka\\UI_Jaka.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-06T07:02:33.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "JakaScriptBuilder.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Teach\\JakaScriptBuilder.cs",
+              "RelativeDocumentMoniker": "UI_Jaka\\Teach\\JakaScriptBuilder.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Teach\\JakaScriptBuilder.cs",
+              "RelativeToolTip": "UI_Jaka\\Teach\\JakaScriptBuilder.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAwwBMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T18:35:06.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "TeachFileService.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Teach\\TeachFileService.cs",
+              "RelativeDocumentMoniker": "UI_Jaka\\Teach\\TeachFileService.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Teach\\TeachFileService.cs",
+              "RelativeToolTip": "UI_Jaka\\Teach\\TeachFileService.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAowDsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T18:21:10.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "RobotJogService.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Core\\RobotJogService.cs",
+              "RelativeDocumentMoniker": "UI_Jaka\\Core\\RobotJogService.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Core\\RobotJogService.cs",
+              "RelativeToolTip": "UI_Jaka\\Core\\RobotJogService.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAYwBAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T15:56:24.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "PowerButtonConverter.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Converters\\PowerButtonConverter.cs",
+              "RelativeDocumentMoniker": "UI_Jaka\\Converters\\PowerButtonConverter.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Converters\\PowerButtonConverter.cs",
+              "RelativeToolTip": "UI_Jaka\\Converters\\PowerButtonConverter.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAApwBsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T10:48:27.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Core\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "UI_Jaka\\Core\\RelayCommand.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Core\\RelayCommand.cs",
+              "RelativeToolTip": "UI_Jaka\\Core\\RelayCommand.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAhwCUAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T16:56:23.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ObservableObject.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Core\\ObservableObject.cs",
+              "RelativeDocumentMoniker": "UI_Jaka\\Core\\ObservableObject.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Core\\ObservableObject.cs",
+              "RelativeToolTip": "UI_Jaka\\Core\\ObservableObject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T09:53:19.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "JogDirection.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Core\\Enums\\JogDirection.cs",
+              "RelativeDocumentMoniker": "UI_Jaka\\Core\\Enums\\JogDirection.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Core\\Enums\\JogDirection.cs",
+              "RelativeToolTip": "UI_Jaka\\Core\\Enums\\JogDirection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T15:35:12.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "SetPayLoadViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\MVVM\\ViewModel\\SetPayLoadViewModel.cs",
+              "RelativeDocumentMoniker": "UI_Jaka\\MVVM\\ViewModel\\SetPayLoadViewModel.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\MVVM\\ViewModel\\SetPayLoadViewModel.cs",
+              "RelativeToolTip": "UI_Jaka\\MVVM\\ViewModel\\SetPayLoadViewModel.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA2wBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T12:25:05.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "BoolToPowerTextConverter.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Converters\\BoolToPowerTextConverter.cs",
+              "RelativeDocumentMoniker": "UI_Jaka\\Converters\\BoolToPowerTextConverter.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Converters\\BoolToPowerTextConverter.cs",
+              "RelativeToolTip": "UI_Jaka\\Converters\\BoolToPowerTextConverter.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAuwAgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T09:43:28.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "HomeView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\MVVM\\View\\HomeView.xaml.cs",
+              "RelativeDocumentMoniker": "UI_Jaka\\MVVM\\View\\HomeView.xaml.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\MVVM\\View\\HomeView.xaml.cs",
+              "RelativeToolTip": "UI_Jaka\\MVVM\\View\\HomeView.xaml.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAqwBkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T02:57:30.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "HomeViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\MVVM\\ViewModel\\HomeViewModel.cs",
+              "RelativeDocumentMoniker": "UI_Jaka\\MVVM\\ViewModel\\HomeViewModel.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\MVVM\\ViewModel\\HomeViewModel.cs",
+              "RelativeToolTip": "UI_Jaka\\MVVM\\ViewModel\\HomeViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T02:43:13.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "EnableButtonConverter.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Converters\\EnableButtonConverter.cs",
+              "RelativeDocumentMoniker": "UI_Jaka\\Converters\\EnableButtonConverter.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Converters\\EnableButtonConverter.cs",
+              "RelativeToolTip": "UI_Jaka\\Converters\\EnableButtonConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T11:25:20.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "BoolToEnableTextConverter.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Converters\\BoolToEnableTextConverter.cs",
+              "RelativeDocumentMoniker": "UI_Jaka\\Converters\\BoolToEnableTextConverter.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Converters\\BoolToEnableTextConverter.cs",
+              "RelativeToolTip": "UI_Jaka\\Converters\\BoolToEnableTextConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T10:01:38.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "BoolToFlashColorConverter.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Converters\\BoolToFlashColorConverter.cs",
+              "RelativeDocumentMoniker": "UI_Jaka\\Converters\\BoolToFlashColorConverter.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\Converters\\BoolToFlashColorConverter.cs",
+              "RelativeToolTip": "UI_Jaka\\Converters\\BoolToFlashColorConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T08:51:51.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "HomeView.xaml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\MVVM\\View\\HomeView.xaml",
+              "RelativeDocumentMoniker": "UI_Jaka\\MVVM\\View\\HomeView.xaml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\MVVM\\View\\HomeView.xaml",
+              "RelativeToolTip": "UI_Jaka\\MVVM\\View\\HomeView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-04T09:02:01.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "UI_Jaka\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\AssemblyInfo.cs",
+              "RelativeToolTip": "UI_Jaka\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:02:43.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\App.xaml.cs",
+              "RelativeDocumentMoniker": "UI_Jaka\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\test\\app4\\MVVM_JAKA-main-1\\MVVM_JAKA-main\\UI_Jaka\\UI_Jaka\\App.xaml.cs",
+              "RelativeToolTip": "UI_Jaka\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T07:04:19.219Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
